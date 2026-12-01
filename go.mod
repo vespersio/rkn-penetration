@@ -1,6 +1,6 @@
 module github.com/vyesenin/rkn-penetration
 
-go 1.22
+go 1.27
 
 require (
 	github.com/v2fly/v2ray-core/v5 v5.29.0
